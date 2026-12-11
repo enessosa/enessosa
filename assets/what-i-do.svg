@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="128" viewBox="0 0 960 128">
+  <g fill="#161b22" stroke="#3d444d">
+    <rect x="1" y="1" width="306" height="126" rx="12"/>
+    <rect x="327" y="1" width="306" height="126" rx="12"/>
+    <rect x="653" y="1" width="306" height="126" rx="12"/>
+  </g>
+
+  <g font-family="system-ui, sans-serif">
+    <g fill="#e6edf3" font-size="21" font-weight="700">
+      <text x="21" y="40">Projects</text>
+      <text x="347" y="40">Studies</text>
+      <text x="673" y="40">Open Source</text>
+    </g>
+
+    <g fill="#b1bac4" font-size="15">
+      <text x="21" y="73">Designing, building, and operating
+        <tspan x="21" dy="22">software systems.</tspan>
+      </text>
+      <text x="347" y="73">Evaluating architectural trade-offs
+        <tspan x="347" dy="22">through empirical experiments.</tspan>
+      </text>
+      <text x="673" y="73">Exploring and contributing to
+        <tspan x="673" dy="22">established software projects.</tspan>
+      </text>
+    </g>
+  </g>
+</svg>
