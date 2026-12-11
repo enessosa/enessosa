@@ -10,28 +10,7 @@ Based in Munich, Germany.
 
 ### What I Do
 
-<table>
-  <thead>
-    <tr>
-      <th align="left">Area</th>
-      <th align="left">Focus</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Projects</strong></td>
-      <td>Designing, building, and operating software systems.</td>
-    </tr>
-    <tr>
-      <td><strong>Studies</strong></td>
-      <td>Evaluating architectural trade-offs through empirical experiments.</td>
-    </tr>
-    <tr>
-      <td><strong>Open Source</strong></td>
-      <td>Exploring and contributing to established software projects.</td>
-    </tr>
-  </tbody>
-</table>
+![Projects — Designing, building, and operating software systems. Studies — Evaluating architectural trade-offs through empirical experiments. Open Source — Exploring and contributing to established software projects.](./assets/what-i-do.svg)
 
 ### Technologies & Tools
 
