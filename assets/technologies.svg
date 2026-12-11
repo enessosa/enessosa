@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="144" viewBox="0 0 960 144">
+  <g stroke="#475569" stroke-width="2">
+    <path d="M18 24V94"/>
+    <path d="M506 24V94"/>
+  </g>
+
+  <g fill="#7fa8df">
+    <circle cx="18" cy="24" r="5"/>
+    <circle cx="18" cy="94" r="5"/>
+    <circle cx="506" cy="24" r="5"/>
+    <circle cx="506" cy="94" r="5"/>
+  </g>
+
+  <g font-family="system-ui, sans-serif">
+    <g fill="#7fa8df" font-size="21" font-weight="700">
+      <text x="38" y="31">Architecture</text>
+      <text x="38" y="101">Languages</text>
+      <text x="526" y="31">Frameworks</text>
+      <text x="526" y="101">Infrastructure</text>
+    </g>
+
+    <g fill="#8b949e" font-size="17">
+      <text x="38" y="57">LeanIX · UML · ADRs</text>
+      <text x="38" y="127">Java · Python · SQL</text>
+      <text x="526" y="57">Spring Boot · Quarkus</text>
+      <text x="526" y="127">Docker · Azure · Terraform · PostgreSQL</text>
+    </g>
+  </g>
+</svg>
